@@ -107,4 +107,4 @@ npm install -g holomime
 
 holomime.com
 
-github.com/productstein/holomime
+github.com/produktstein/holomime

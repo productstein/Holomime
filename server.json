@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.productstein/holomime",
+  "name": "io.github.produktstein/holomime",
   "description": "Behavioral therapy for AI agents — self-diagnosis, alignment, and training via MCP",
   "repository": {
-    "url": "https://github.com/productstein/holomime",
+    "url": "https://github.com/produktstein/holomime",
     "source": "github"
   },
   "version": "1.9.2",

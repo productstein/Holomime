@@ -5,7 +5,7 @@ Behavioral alignment for AI agents. Diagnose drift, run therapy sessions, benchm
 ## Install
 
 ```bash
-claude plugin add productstein/holomime
+claude plugin add produktstein/holomime
 ```
 
 ## Skills
@@ -38,6 +38,6 @@ npx holomime personality
 ## Links
 
 - Website: https://holomime.com
-- GitHub: https://github.com/productstein/holomime
+- GitHub: https://github.com/produktstein/holomime
 - npm: https://www.npmjs.com/package/holomime
 - Docs: https://holomime.com/docs

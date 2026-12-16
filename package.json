@@ -32,14 +32,14 @@
   "engines": {
     "node": ">=18"
   },
-  "mcpName": "io.github.productstein/holomime",
+  "mcpName": "io.github.produktstein/holomime",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/productstein/holomime.git"
+    "url": "git+https://github.com/produktstein/holomime.git"
   },
   "homepage": "https://holomime.com",
   "bugs": {
-    "url": "https://github.com/productstein/holomime/issues"
+    "url": "https://github.com/produktstein/holomime/issues"
   },
   "scripts": {
     "build": "tsup",

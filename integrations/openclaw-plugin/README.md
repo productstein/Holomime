@@ -77,4 +77,4 @@ See your agent's behavioral health as a real-time 3D brain visualization.
 - [holomime](https://holomime.com) -- Behavioral therapy for AI agents
 - [Documentation](https://holomime.com/docs)
 - [npm](https://www.npmjs.com/package/holomime)
-- [GitHub](https://github.com/productstein/holomime)
+- [GitHub](https://github.com/produktstein/holomime)

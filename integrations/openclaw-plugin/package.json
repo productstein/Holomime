@@ -27,7 +27,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/productstein/holomime.git",
+    "url": "git+https://github.com/produktstein/holomime.git",
     "directory": "integrations/openclaw-plugin"
   },
   "homepage": "https://holomime.com",

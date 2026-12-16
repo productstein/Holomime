@@ -5,7 +5,7 @@ Submit this as a GitHub Issue at: https://github.com/cline/mcp-marketplace/issue
 ## Fields
 
 **GitHub Repository URL:**
-https://github.com/productstein/holomime
+https://github.com/produktstein/holomime
 
 **Logo Image:**
 Need a 400x400 PNG. Current logo is 256x256 at `site/public/logo-icon.png` — resize to 400x400 before uploading.
